@@ -46,7 +46,8 @@ admin.site.register(Car, CarAdmin)
 ```
 ## OUTPUT
 
-![alt text](<Screenshot 2026-11-24 141911-1.png>)
+<img width="1230" height="906" alt="image" src="https://github.com/user-attachments/assets/f8c891cc-3ae9-4798-bb29-1b35b9d26ed0" />
+
 
 
 ## RESULT
